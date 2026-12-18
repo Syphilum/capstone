@@ -1,0 +1,110 @@
+{
+  "students": [
+    {
+      "role": "student",
+      "user_id": "STD001",
+      "full_name": "Andi Pratama",
+      "email": "andi.pratama@example.edu",
+      "nim": "240211060001",
+      "major": "Teknik Informatika",
+      "gpa": 3.72
+    },
+    {
+      "role": "student",
+      "user_id": "STD002",
+      "full_name": "Siti Rahmawati",
+      "email": "siti.rahmawati@example.edu",
+      "nim": "240211060002",
+      "major": "Teknik Informatika",
+      "gpa": 3.55
+    }
+  ],
+  "lecturers": [
+    {
+      "role": "lecturer",
+      "user_id": "LEC001",
+      "full_name": "Dr. Budi Santoso",
+      "email": "budi.santoso@example.edu",
+      "nidn": "0012058501",
+      "department": "Teknik Informatika"
+    },
+    {
+      "role": "lecturer",
+      "user_id": "LEC002",
+      "full_name": "Ir. Dewi Lestari, M.T.",
+      "email": "dewi.lestari@example.edu",
+      "nidn": "0018098802",
+      "department": "Teknik Informatika"
+    }
+  ],
+  "courses": [
+    {
+      "course_code": "CSP2171",
+      "title": "Pemrograman Berorientasi Objek",
+      "credits": 3,
+      "syllabus_modules": [
+        {
+          "week": 1,
+          "title": "Pengenalan Paradigma PBO",
+          "topics": ["Kelas", "Objek", "Type Hints"]
+        },
+        {
+          "week": 4,
+          "title": "Enkapsulasi dan Relasi Antarobjek",
+          "topics": ["Private Attribute", "Composition", "Aggregation"]
+        },
+        {
+          "week": 8,
+          "title": "Penanganan Eksepsi dan Persistensi",
+          "topics": ["Custom Exception", "try-except-else-finally", "JSON"]
+        }
+      ]
+    },
+    {
+      "course_code": "CSP2172",
+      "title": "Struktur Data dan Algoritma",
+      "credits": 3,
+      "syllabus_modules": [
+        {
+          "week": 1,
+          "title": "Kompleksitas Waktu dan Ruang",
+          "topics": ["Big-O", "Analisis Algoritma"]
+        },
+        {
+          "week": 6,
+          "title": "Tree dan Graph",
+          "topics": ["BST", "BFS", "DFS"]
+        }
+      ]
+    }
+  ],
+  "enrollments": [
+    {
+      "enrollment_id": "ENR001",
+      "student_id": "STD001",
+      "course_code": "CSP2171",
+      "lecturer_id": "LEC001",
+      "score": 3.85,
+      "semester": "Ganjil 2026/2027",
+      "enrolled_at": "2026-09-01T08:00:00"
+    },
+    {
+      "enrollment_id": "ENR002",
+      "student_id": "STD001",
+      "course_code": "CSP2172",
+      "lecturer_id": "LEC002",
+      "score": 3.60,
+      "semester": "Ganjil 2026/2027",
+      "enrolled_at": "2026-09-01T08:05:00"
+    },
+    {
+      "enrollment_id": "ENR003",
+      "student_id": "STD002",
+      "course_code": "CSP2171",
+      "lecturer_id": "LEC001",
+      "score": 3.55,
+      "semester": "Ganjil 2026/2027",
+      "enrolled_at": "2026-09-01T08:10:00"
+    }
+  ]
+}
